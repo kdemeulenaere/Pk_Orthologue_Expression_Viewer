@@ -278,7 +278,7 @@ make_plot <- function(results, add_citation = FALSE) {
     citation <- cowplot::ggdraw() +
       theme(plot.background = element_rect(fill = "white", color = NA)) +
       cowplot::draw_label(
-        "De Meulenaere et al., 2026, doi: 10.64898/2026.02.09.704036.",
+        "De Meulenaere et al., 2026, doi: 10.1371/journal.ppat.1014727.",
         x = 0, y = 0.5, hjust = 0, vjust = 0.5,
         size = 10, color = "gray40"
       )
