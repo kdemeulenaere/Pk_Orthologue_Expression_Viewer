@@ -9,7 +9,7 @@
 
 # To launch the App, do:
 # library(shiny)
-# runApp("path/Pk_Orthologue_Exression_Viewer") #app.R is stored in /Pk_Orthologue_Exression_Viewer directory.
+# runApp("path/Pk_Orthologue_Expression_Viewer") #app.R is stored in /Pk_Orthologue_Expression_Viewer directory.
 
 
 #### Load packages ####
@@ -585,13 +585,13 @@ UI <- fluidPage(
                     <p>The code for this Shiny App can be found on this Github repository: https://github.com/kdemeulenaere/Pk_Orthologue_Expression_Viewer.</p>
 
                     <p><b>For more methodological details, see:</b><br>
-                    De Meulenaere et al., 2026, doi: 10.64898/2026.02.09.704036.</p>
+                    De Meulenaere et al., 2026, PLoS Pathog 22(11): e1014727, doi: 10.1371/journal.ppat.1014727</p>
 
                     <h4 class='section-title'>Sample and data origins:</h4>
                     <ul>
-                      <li><b><i>P. knowlesi</i>:</b> De Meulenaere et al., 2026, doi: 10.64898/2026.02.09.704036. Line A1-H.1 was synchronised and collected at 5 IDC time points (5, 14, 20, 24, 27 hpi). This line was grown <i>in vitro</i> in human erythrocytes, and does not produce gametocytes. The 5 hpi time point can show minor schizont contamination.</li>
-                      <li><b><i>P. vivax</i>:</b> Zhu et al., 2016, Scientific reports. doi: 10.1038/srep20498. Clinical isolate smru1 contained mainly ring stages, was then matured <i>ex vivo</i>, and collected at 7 IDC time points (6, 18, 24, 30, 36, 42, 48 hpi). Since smru1 originates from a patient, it contains gametocytes.</li>
-                      <li><b><i>P. falciparum</i>:</b> Subudhi et al., 2020, Nature Communications. doi: 10.1038/s41467-020-16593-y. Strain II3 (derived from 3D7) was synchronised and collected at 25 IDC time points (0-48 hpi, collected every 2 hours). The 2 replicates per time point were averaged after normalisation. This line does produce gametocytes.</li>
+                      <li><b><i>P. knowlesi</i>:</b> De Meulenaere et al., 2026, Plos Pathogens, doi: 10.1371/journal.ppat.1014727. Line A1-H.1 was synchronised and collected at 5 IDC time points (5, 14, 20, 24, 27 hpi). This line was grown <i>in vitro</i> in human erythrocytes, and does not produce gametocytes. The 5 hpi time point can show minor schizont contamination.</li>
+                      <li><b><i>P. vivax</i>:</b> Zhu et al., 2016, Scientific reports, doi: 10.1038/srep20498. Clinical isolate smru1 contained mainly ring stages, was then matured <i>ex vivo</i>, and collected at 7 IDC time points (6, 18, 24, 30, 36, 42, 48 hpi). Since smru1 originates from a patient, it contains gametocytes.</li>
+                      <li><b><i>P. falciparum</i>:</b> Subudhi et al., 2020, Nature Communications, doi: 10.1038/s41467-020-16593-y. Strain II3 (derived from 3D7) was synchronised and collected at 25 IDC time points (0-48 hpi, collected every 2 hours). The 2 replicates per time point were averaged after normalisation. This line does produce gametocytes.</li>
                     </ul>
 
                     <h4 class='section-title'>Plot:</h4>
@@ -747,7 +747,7 @@ UI <- fluidPage(
   div(
     id = "app-footer",
     div(
-      HTML("<span style='margin-right: 4em;'>v2.0</span>If you use this tool, please cite: De Meulenaere et al., 2026, doi: 10.64898/2026.02.09.704036."),
+      HTML("<span style='margin-right: 4em;'>v2.1</span>If you use this tool, please cite: De Meulenaere et al., 2026, Plos Pathogens 22(11): e1014727, doi: 10.1371/journal.ppat.1014727."),
       style = "font-size: 0.9em; color: gray; text-align: left;
                position: fixed; bottom: 0; left: 0; width: 100%;
                background: white; padding: 5px 20px; z-index: 1000;
